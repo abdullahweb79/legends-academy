@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 560" width="480" height="560" role="img" aria-labelledby="founderTitle">
+  <title id="founderTitle">Founder photo placeholder</title>
+  <rect width="480" height="560" fill="#F5F8FC"/>
+  <circle cx="240" cy="220" r="90" fill="#E3ECF6"/>
+  <path d="M240 130a60 60 0 0 1 60 60c0 33-27 66-60 66s-60-33-60-66a60 60 0 0 1 60-60z" fill="#C3D5E8"/>
+  <path d="M110 460c0-80 58-130 130-130s130 50 130 130" fill="#C3D5E8"/>
+  <rect x="0" y="0" width="480" height="560" fill="none" stroke="#C89B3C" stroke-width="4"/>
+  <text x="240" y="510" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="18" fill="#667085">Replace with founder photo — images/founder/founder.jpg</text>
+</svg>

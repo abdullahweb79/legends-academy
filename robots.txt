@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abdullahweb79.github.io/legends-academy/sitemap.xml

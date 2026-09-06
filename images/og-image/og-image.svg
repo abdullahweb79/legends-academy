@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#102A43"/>
+  <rect x="40" y="40" width="1120" height="550" fill="none" stroke="#C89B3C" stroke-width="2"/>
+  <circle cx="600" cy="250" r="70" fill="none" stroke="#C89B3C" stroke-width="3"/>
+  <text x="600" y="262" text-anchor="middle" font-family="Georgia, serif" font-size="46" font-weight="700" fill="#FFFFFF">LA</text>
+  <text x="600" y="380" text-anchor="middle" font-family="Georgia, serif" font-size="54" font-weight="700" fill="#FFFFFF" letter-spacing="4">LEGENDS ACADEMY</text>
+  <text x="600" y="425" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#C89B3C" letter-spacing="6">LEARN. GROW. ACHIEVE.</text>
+</svg>
