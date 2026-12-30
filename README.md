@@ -119,3 +119,10 @@ Every such area is marked with an editable placeholder — please replace
 placeholders with verified information before publishing, and hide any
 section you don't yet have real content for (Results/Achievements and
 Testimonials are the two most likely candidates).
+
+
+## Live demo
+
+> **Live demo:** [Add the deployed URL here after deployment has completed and the site has been tested.]
+
+This placeholder is intentional. Do not publish an unverified URL. For server-backed applications, deploy the backend and database before adding a public demo link.
